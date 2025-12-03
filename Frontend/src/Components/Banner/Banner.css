@@ -1,0 +1,12 @@
+
+.banner{
+    display: flex;
+    justify-content: center;
+    /* width: 100vw; */
+    /* background-color: aqua; */
+    margin-top: 40px;
+}
+
+.banner img{
+    height: 500px;
+}
